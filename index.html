@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.2/dist/sweetalert2.min.css
+" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pacifico&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container d-flex flex-column justify-content-center align-items-center">
+
+        <div class="header text-center my-5">
+            <h1 class="d-inline-block position-relative">Bookmarker</h1>
+        </div>
+        <div class="form-section d-flex flex-column align-items-center w-100">
+            <h2>
+                <i class="fa-solid fa-bookmark"></i>
+                Bookmark your favorite websites
+                <i class="fa-solid fa-bookmark"></i>
+            </h2>
+
+            <div class="site-name d-flex flex-column justify-content-center w-75 my-3">
+                <label class="pb-2" for="">
+                    <i class="fa-solid fa-folder-tree"></i>
+                    Site Name</label>
+                <input id="title" class="form-control" type="text" placeholder="Bookmark Name">
+            </div>
+            <div class="site-url d-flex flex-column justify-content-center w-75 mb-4">
+                <label class="pb-2" for="">
+                    <i class="fa-solid fa-share-nodes"></i>
+                    Site URL</label>
+                <input id="url" class="form-control" type="url" placeholder="Website URL">
+            </div>
+            <button onclick="creaturl()" class=" btn-submit px-5 rounded mb-5 ">Submit</button>
+        </div>
+
+
+
+        <table class=" table mt-4 text-center bg-light">
+            <thead>
+                <tr>
+                    <th class="text-capitalize">Index</th>
+                    <th class="text-capitalize">Website Name</th>
+                    <th class="text-capitalize">Visit</th>
+                    <th class="text-capitalize">Delete</th>
+                </tr>
+            </thead>
+            <tbody id="boxes">
+                <!-- <td class="">1</td>
+                <td class="">what is life</td>
+                <td><a target="_blank" href="${linkStore[i].urllink}">
+                        <button class="btn btn-visit rounded">
+                            <i class="fa-solid fa-eye"></i>
+                            Visit</button>
+                    </a></td>
+                <td><button class="btn btn-delete bg-danger rounded">
+                        <i class="fa-solid fa-trash"></i>Delete</button></td> -->
+            </tbody>
+
+        </table>
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.2/dist/sweetalert2.all.min.js
+"></script>
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
